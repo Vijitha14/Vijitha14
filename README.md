@@ -1,16 +1,16 @@
 # 👋 Hi, I'm Glory Vijitha!
 
-💻 Computer Science Engineering Student passionate about building AI-powered applications, workflow automation systems, and software solutions.
+ Computer Science Engineering Student passionate about building AI-powered applications, workflow automation systems, and software solutions.
 
-## 🚀 Currently Building
+##  Currently Building
 
-- 🤖 AI Applications using LLMs & Generative AI
-- ⚙️ Workflow Automation with n8n & APIs
-- 🐍 Python-based Software Development
-- 🌐 Open Source Contributions (GSSoC 2026)
-- 🚀 Deploying real-world AI projects
+-  AI Applications using LLMs & Generative AI
+-  Workflow Automation with n8n & APIs
+-  Python-based Software Development
+-  Open Source Contributions (GSSoC 2026)
+-  Deploying real-world AI projects
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages**
 - Python
@@ -36,18 +36,18 @@
 - Telegram Bot API
 - Google Sheets API
 
-## 📌 Featured Projects
+##  Featured Projects
 
-🚀 CareerPilot AI
+ CareerPilot AI
 > AI Resume Analyzer & Placement Copilot powered by Gemini API.
 
-😊 Sentio
+ Sentio
 > AI-powered mood tracking assistant with NLP and sentiment analysis.
 
-⚡ Event-Driven Task Automation Platform
+ Event-Driven Task Automation Platform
 > Automated task tracking using n8n, Telegram Bot API & Google Sheets.
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 - AI Application Development
 - Software Engineering
@@ -55,7 +55,7 @@
 - System Design
 - Cloud Deployment
 
-## 🎯 2026 Goals
+##  2026 Goals
 
 - Build production-ready AI applications
 - Contribute more to Open Source
